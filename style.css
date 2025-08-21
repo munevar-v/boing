@@ -1,0 +1,44 @@
+div{
+  background-color: #1B4079; 
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  position: relative;
+  top: 250px;
+  left: 500px;
+  animation-name: boing;
+  animation-duration: 6s;
+  animation-iteration-count: infinite
+}
+@keyframes boing{
+  0%{
+    background-color: #1B4079
+  }
+  20%{
+    background-color: #4d7c8a;
+    width: 100px;
+    height: 50px;
+    top: 0
+ }
+  40% {
+    background-color: #7f9c96;
+    widht: 50px;
+    height: 200px;
+    left: 20px
+  }
+  60%{
+    background-color: #8fad88;
+    widht: 400px;
+    height: -50px;
+    right: 600px
+  }
+  80%{
+    background-color: #cbdf90;
+    widht: 800px;
+    height: 20px;
+    top: 650px
+  }
+  100%{
+    background-color: #1B4079
+  }
+}
